@@ -1,6 +1,7 @@
 package ru.sinbane.orangepass;
 
 import org.bukkit.Material;
+import org.bukkit.configuration.ConfigurationSection;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -11,27 +12,22 @@ public class QuestManager {
 
     public void load(OrangePassPlugin plugin) {
         quests.clear();
-        List<?> list = plugin.getConfig().getList("quests");
+        List<Map<?, ?>> list = plugin.getConfig().getMapList("quests");
         if (list == null) return;
 
         int idx = 1;
-        for (Object o : list) {
-            if (!(o instanceof Map)) continue;
-            Map<?, ?> map = (Map<?, ?>) o;
+        for (Map<?, ?> raw : list) {
+            ConfigurationSection sec = plugin.getConfig().createSection("tmp" + idx, raw);
 
-            String tier = String.valueOf(map.getOrDefault("tier", "easy"));
-            String title = String.valueOf(map.getOrDefault("title", "Задание " + idx));
-            Material mat = Material.matchMaterial(String.valueOf(map.getOrDefault("material", "STONE")));
+            String tier = sec.getString("tier", "easy");
+            String title = sec.getString("title", "Задание " + idx);
+            Material mat = Material.matchMaterial(sec.getString("material", "STONE"));
             if (mat == null) mat = Material.STONE;
-            int amount = Integer.parseInt(String.valueOf(map.getOrDefault("amount", 1)));
-            String desc = String.valueOf(map.getOrDefault("description", "Принеси " + amount + "x " + mat.name()));
-            String rewardText = String.valueOf(map.getOrDefault("reward-text", "Награда"));
+            int amount = sec.getInt("amount", 1);
+            String desc = sec.getString("description", "Принеси " + amount + "x " + mat.name());
+            String rewardText = sec.getString("reward-text", "Награда");
 
-            List<String> cmds = new ArrayList<>();
-            Object rc = map.get("rewards");
-            if (rc instanceof List) {
-                for (Object c : (List<?>) rc) cmds.add(String.valueOf(c));
-            }
+            List<String> cmds = new ArrayList<>(sec.getStringList("rewards"));
 
             quests.add(new Quest(idx, tier, title, mat, amount, desc, rewardText, cmds));
             idx++;
