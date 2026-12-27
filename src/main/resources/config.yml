@@ -1,0 +1,330 @@
+cooldown-seconds: 600
+
+messages:
+  ready-notify: "&a&l[OrangePass] &fЗадания BattlePass ждут! Пропиши &e/opass&f."
+  cooldown-notify: "&cСледующее задание доступно через &e%time%&c."
+  received: "&a&l[OrangePass] &fТы получил: %reward%"
+  inventory-full: "&cИнвентарь полон! Освободи место."
+  no-permission: "&cУ тебя нет прав на эту команду."
+
+quests:
+  - tier: easy
+    title: "Древесина для стройки"
+    description: "Принеси 32 дубовых бревна"
+    reward-text: "100 токенов"
+    material: OAK_LOG
+    amount: 32
+    rewards:
+      - "points give %player% 100"
+  - tier: easy
+    title: "Каменный фундамент"
+    description: "Принеси 64 булыжника"
+    reward-text: "100 токенов"
+    material: COBBLESTONE
+    amount: 64
+    rewards:
+      - "points give %player% 100"
+  - tier: easy
+    title: "Уголь для печи"
+    description: "Принеси 32 угля"
+    reward-text: "100 токенов"
+    material: COAL
+    amount: 32
+    rewards:
+      - "points give %player% 100"
+  - tier: easy
+    title: "Железный запас"
+    description: "Принеси 16 железных слитков"
+    reward-text: "150 токенов"
+    material: IRON_INGOT
+    amount: 16
+    rewards:
+      - "points give %player% 150"
+  - tier: easy
+    title: "Пшеница на хлеб"
+    description: "Принеси 64 пшеницы"
+    reward-text: "100 токенов"
+    material: WHEAT
+    amount: 64
+    rewards:
+      - "points give %player% 100"
+  - tier: easy
+    title: "Кожа для брони"
+    description: "Принеси 16 кожи"
+    reward-text: "100 токенов"
+    material: LEATHER
+    amount: 16
+    rewards:
+      - "points give %player% 100"
+  - tier: easy
+    title: "Морковь на корм"
+    description: "Принеси 64 моркови"
+    reward-text: "100 токенов"
+    material: CARROT
+    amount: 64
+    rewards:
+      - "points give %player% 100"
+  - tier: easy
+    title: "Песок для стекла"
+    description: "Принеси 64 песка"
+    reward-text: "100 токенов"
+    material: SAND
+    amount: 64
+    rewards:
+      - "points give %player% 100"
+  - tier: easy
+    title: "Красная пыль"
+    description: "Принеси 32 красной пыли"
+    reward-text: "100 токенов"
+    material: REDSTONE
+    amount: 32
+    rewards:
+      - "points give %player% 100"
+  - tier: easy
+    title: "Стрелы для охоты"
+    description: "Принеси 32 стрелы"
+    reward-text: "200 токенов"
+    material: ARROW
+    amount: 32
+    rewards:
+      - "points give %player% 200"
+  - tier: normal
+    title: "Золотой запас"
+    description: "Принеси 16 золотых слитков"
+    reward-text: "300 токенов"
+    material: GOLD_INGOT
+    amount: 16
+    rewards:
+      - "points give %player% 300"
+  - tier: normal
+    title: "Алмазный блеск"
+    description: "Принеси 8 алмазов"
+    reward-text: "400 токенов"
+    material: DIAMOND
+    amount: 8
+    rewards:
+      - "points give %player% 400"
+  - tier: normal
+    title: "Изумрудный клад"
+    description: "Принеси 8 изумрудов"
+    reward-text: "400 токенов"
+    material: EMERALD
+    amount: 8
+    rewards:
+      - "points give %player% 400"
+  - tier: normal
+    title: "Обсидиан для портала"
+    description: "Принеси 16 обсидиана"
+    reward-text: "350 токенов"
+    material: OBSIDIAN
+    amount: 16
+    rewards:
+      - "points give %player% 350"
+  - tier: normal
+    title: "Кварц Нижнего мира"
+    description: "Принеси 32 кварца"
+    reward-text: "350 токенов"
+    material: QUARTZ
+    amount: 32
+    rewards:
+      - "points give %player% 350"
+  - tier: normal
+    title: "Светокамень"
+    description: "Принеси 16 светокамня"
+    reward-text: "300 токенов"
+    material: GLOWSTONE
+    amount: 16
+    rewards:
+      - "points give %player% 300"
+  - tier: normal
+    title: "Костная мука"
+    description: "Принеси 64 костной муки"
+    reward-text: "300 токенов"
+    material: BONE_MEAL
+    amount: 64
+    rewards:
+      - "points give %player% 300"
+  - tier: normal
+    title: "Тёмный дуб"
+    description: "Принеси 64 бревна тёмного дуба"
+    reward-text: "300 токенов"
+    material: DARK_OAK_LOG
+    amount: 64
+    rewards:
+      - "points give %player% 300"
+  - tier: normal
+    title: "Мёд в сотах"
+    description: "Принеси 16 мёда в сотах"
+    reward-text: "400 токенов"
+    material: HONEYCOMB
+    amount: 16
+    rewards:
+      - "points give %player% 400"
+  - tier: normal
+    title: "Незерский кирпич"
+    description: "Принеси 64 незерских кирпича"
+    reward-text: "450 токенов"
+    material: NETHER_BRICK
+    amount: 64
+    rewards:
+      - "points give %player% 450"
+  - tier: hard
+    title: "Железный арсенал"
+    description: "Принеси 16 железных блоков"
+    reward-text: "600 токенов"
+    material: IRON_BLOCK
+    amount: 16
+    rewards:
+      - "points give %player% 600"
+  - tier: hard
+    title: "Золотые блоки"
+    description: "Принеси 16 золотых блоков"
+    reward-text: "600 токенов"
+    material: GOLD_BLOCK
+    amount: 16
+    rewards:
+      - "points give %player% 600"
+  - tier: hard
+    title: "Алмазные блоки"
+    description: "Принеси 4 алмазных блока"
+    reward-text: "800 токенов"
+    material: DIAMOND_BLOCK
+    amount: 4
+    rewards:
+      - "points give %player% 800"
+  - tier: hard
+    title: "Изумрудные блоки"
+    description: "Принеси 4 изумрудных блока"
+    reward-text: "800 токенов"
+    material: EMERALD_BLOCK
+    amount: 4
+    rewards:
+      - "points give %player% 800"
+  - tier: hard
+    title: "Древние обломки"
+    description: "Принеси 8 древних обломков"
+    reward-text: "900 токенов"
+    material: ANCIENT_DEBRIS
+    amount: 8
+    rewards:
+      - "points give %player% 900"
+  - tier: hard
+    title: "Незеритовые слитки"
+    description: "Принеси 2 незеритовых слитка"
+    reward-text: "1000 токенов"
+    material: NETHERITE_INGOT
+    amount: 2
+    rewards:
+      - "points give %player% 1000"
+  - tier: hard
+    title: "Жемчуг Края"
+    description: "Принеси 32 жемчуга Края"
+    reward-text: "700 токенов"
+    material: ENDER_PEARL
+    amount: 32
+    rewards:
+      - "points give %player% 700"
+  - tier: hard
+    title: "Око Края"
+    description: "Принеси 16 очей Края"
+    reward-text: "800 токенов"
+    material: ENDER_EYE
+    amount: 16
+    rewards:
+      - "points give %player% 800"
+  - tier: hard
+    title: "Звезда Нижнего мира"
+    description: "Принеси 2 звезды Нижнего мира"
+    reward-text: "1000 токенов"
+    material: NETHER_STAR
+    amount: 2
+    rewards:
+      - "points give %player% 1000"
+  - tier: hard
+    title: "Тотем бессмертия"
+    description: "Принеси 2 тотема бессмертия"
+    reward-text: "1000 токенов"
+    material: TOTEM_OF_UNDYING
+    amount: 2
+    rewards:
+      - "points give %player% 1000"
+  - tier: hard
+    title: "Шалкеровый панцирь"
+    description: "Принеси 8 шалкеровых панцирей"
+    reward-text: "800 токенов"
+    material: SHULKER_SHELL
+    amount: 8
+    rewards:
+      - "points give %player% 800"
+  - tier: hard
+    title: "Кристаллы Края"
+    description: "Принеси 8 кристаллов Края"
+    reward-text: "800 токенов"
+    material: END_CRYSTAL
+    amount: 8
+    rewards:
+      - "points give %player% 800"
+  - tier: hard
+    title: "Крылья Элитры"
+    description: "Принеси 1 элитру"
+    reward-text: "1000 токенов"
+    material: ELYTRA
+    amount: 1
+    rewards:
+      - "points give %player% 1000"
+  - tier: hard
+    title: "Череп визер-скелета"
+    description: "Принеси 8 черепов визер-скелета"
+    reward-text: "800 токенов"
+    material: WITHER_SKELETON_SKULL
+    amount: 8
+    rewards:
+      - "points give %player% 800"
+  - tier: hard
+    title: "Морской фонарь"
+    description: "Принеси 64 морских фонаря"
+    reward-text: "600 токенов"
+    material: SEA_LANTERN
+    amount: 64
+    rewards:
+      - "points give %player% 600"
+  - tier: hard
+    title: "Маяк"
+    description: "Принеси 1 маяк"
+    reward-text: "1000 токенов"
+    material: BEACON
+    amount: 1
+    rewards:
+      - "points give %player% 1000"
+  - tier: hard
+    title: "Драконье яйцо"
+    description: "Принеси 1 драконье яйцо"
+    reward-text: "1000 токенов"
+    material: DRAGON_EGG
+    amount: 1
+    rewards:
+      - "points give %player% 1000"
+  - tier: hard
+    title: "Зачарованное золотое яблоко"
+    description: "Принеси 4 зачарованных золотых яблока"
+    reward-text: "900 токенов"
+    material: ENCHANTED_GOLDEN_APPLE
+    amount: 4
+    rewards:
+      - "points give %player% 900"
+  - tier: final
+    title: "Испытание Герцога"
+    description: "Принеси 1 незеритовый блок"
+    reward-text: "Привилегия Герцог"
+    material: NETHERITE_BLOCK
+    amount: 1
+    rewards:
+      - "lp user %player% parent add gercog"
+  - tier: bonus
+    title: "Финальный рывок"
+    description: "Принеси 8 звёзд Нижнего мира"
+    reward-text: "5000 токенов"
+    material: NETHER_STAR
+    amount: 8
+    rewards:
+      - "points give %player% 5000"

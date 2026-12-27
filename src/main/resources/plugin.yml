@@ -1,0 +1,19 @@
+name: OrangePass
+version: 1.0.0
+main: ru.sinbane.orangepass.OrangePassPlugin
+api-version: 1.16
+author: SinBane
+description: Однодневный battlepass с 40 заданиями и привилегией Герцог
+
+commands:
+  opass:
+    description: Открыть меню BattlePass
+    usage: /opass
+    aliases: [battlepass, pass]
+    permission: orangepass.use
+
+permissions:
+  orangepass.use:
+    default: true
+  orangepass.admin:
+    default: op
